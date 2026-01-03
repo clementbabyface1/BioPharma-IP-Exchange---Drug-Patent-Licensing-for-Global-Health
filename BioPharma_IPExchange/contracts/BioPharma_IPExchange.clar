@@ -254,7 +254,6 @@
         revenue-shared: u0
       }
     )
-    
     ;; Update patent statistics
     (map-set patents
       { patent-id: patent-id }
