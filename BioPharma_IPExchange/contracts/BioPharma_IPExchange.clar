@@ -406,7 +406,6 @@
     (ok true)
   )
 )
-
 ;; Revoke humanitarian status
 (define-public (revoke-humanitarian-org (organization principal))
   (begin
