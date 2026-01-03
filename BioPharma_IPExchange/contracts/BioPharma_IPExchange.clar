@@ -213,7 +213,6 @@
     (ok new-patent-id)
   )
 )
-
 ;; Purchase a license for a patent
 (define-public (purchase-license 
   (patent-id uint)
