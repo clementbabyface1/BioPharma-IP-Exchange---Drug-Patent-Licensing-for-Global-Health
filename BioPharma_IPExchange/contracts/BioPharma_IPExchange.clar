@@ -51,7 +51,6 @@
     total-revenue: uint
   }
 )
-
 ;; License Agreements
 (define-map licenses
   { license-id: uint }
