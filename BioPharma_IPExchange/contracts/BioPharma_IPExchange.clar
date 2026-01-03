@@ -159,7 +159,6 @@
 )
 
 ;; Public functions
-
 ;; Register a new drug patent
 (define-public (register-patent 
   (patent-name (string-ascii 100))
