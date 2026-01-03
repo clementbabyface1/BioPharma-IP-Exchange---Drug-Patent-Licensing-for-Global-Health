@@ -359,7 +359,6 @@
     (ok true)
   )
 )
-
 ;; Update patent pricing
 (define-public (update-patent-pricing 
   (patent-id uint)
