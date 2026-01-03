@@ -324,7 +324,6 @@
     (ok royalty-amount)
   )
 )
-
 ;; Revoke a license (by patent owner)
 (define-public (revoke-license (license-id uint))
   (let
